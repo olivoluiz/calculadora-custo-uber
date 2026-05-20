@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de Custo Uber</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Calculadora de Custo Uber</h1>
+      <p>Calcule combustível, lucro estimado e divisão da viagem.</p>
+
+      <form id="form">
+        <label>
+          Distância total (km)
+          <input type="number" id="distancia" placeholder="Ex: 120" required />
+        </label>
+
+        <label>
+          Consumo do carro (km/l)
+          <input type="number" id="consumo" placeholder="Ex: 12" required />
+        </label>
+
+        <label>
+          Preço do combustível (R$)
+          <input type="number" id="preco" placeholder="Ex: 6.30" step="0.01" required />
+        </label>
+
+        <label>
+          Valor recebido/cobrado (R$)
+          <input type="number" id="valor" placeholder="Ex: 180" step="0.01" required />
+        </label>
+
+        <label>
+          Número de pessoas
+          <input type="number" id="pessoas" placeholder="Ex: 3" required />
+        </label>
+
+        <button type="submit">Calcular</button>
+      </form>
+
+      <div id="resultado" class="resultado hidden"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
